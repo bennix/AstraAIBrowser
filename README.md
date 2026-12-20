@@ -1,6 +1,6 @@
 # Astra AI Browser
 
-> **License:** Original code authored by bennix: **GPL-3.0-only**.
+> **License:** Original code authored by bennix: **MITNC-1.0**.
 > Upstream and third-party material retain their original terms and notices.
 > See [LICENSE](LICENSE) and [LICENSING.md](LICENSING.md) for the current licensing scope.
 
@@ -101,7 +101,7 @@ Astra is based on the open-source Phi Browser macOS client. Astra's builds are
 independently maintained by this repository and are not official Phi Browser
 releases.
 
-The source is available under the Apache License 2.0. See [LICENSE](LICENSE).
+Upstream source retains the [Apache License 2.0](LICENSES/previous-root-LICENSE.txt).
 Third-party components retain their respective licenses.
 
 ## Official distribution territory and assumption of risk
